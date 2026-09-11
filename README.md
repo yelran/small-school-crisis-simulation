@@ -160,6 +160,13 @@
 <br>
 
 
+## 부록
+[소규모학교 위기 예측 및 시뮬레이션_pdf.pdf](https://github.com/user-attachments/files/32096303/_pdf.pdf)
+
+---
+
+
+
 
 
 
