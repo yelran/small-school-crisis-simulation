@@ -2,6 +2,8 @@
 
 # 소규모 학교 위기 예측 및 시뮬레이션
 
+>[소규모학교 위기 예측 및 시뮬레이션_pdf.pdf](https://github.com/user-attachments/files/32096303/_pdf.pdf)
+>
 > https://walletapi-kr.openbadge.net/api/public-credentials/share/59e17d18-6a58-8937-9f5d-01a0471e04d5
 
 
@@ -158,13 +160,10 @@
 └── requirements.txt
 ```
 
-<br>
 
 
-## 부록
-[소규모학교 위기 예측 및 시뮬레이션_pdf.pdf](https://github.com/user-attachments/files/32096303/_pdf.pdf)
 
----
+
 
 
 
